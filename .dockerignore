@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+**/.env
+**/.env.*
+node_modules
+**/node_modules
+client/dist
+**/*.db
+**/*.db-wal
+**/*.db-shm
+backups
+coverage

@@ -1,0 +1,19 @@
+{
+  "name": "adare-apts-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adare General Hospital APTS Management System (Full-Stack: Node/Express/SQLite + React/Vite/Tailwind)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently -n SERVER,CLIENT -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
