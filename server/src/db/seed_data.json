@@ -1,0 +1,3092 @@
+{
+  "hospital": "Adare General Hospital, Hawassa",
+  "fiscalYear": "2019 E.C.",
+  "recoveryEmail": "danielmengistu33@gmail.com",
+  "months": [
+    "Hamle",
+    "Nehase",
+    "Meskerem",
+    "Tikimt",
+    "Hidar",
+    "Tahisas",
+    "Tir",
+    "Yekatit",
+    "Megabit",
+    "Miaziya",
+    "Ginbot",
+    "Sene"
+  ],
+  "dispUnits": [
+    "1. OPD Pharmacy",
+    "2. Chronic Care Pharmacy",
+    "3. Inpatient Pharmacy",
+    "4. Emergency Pharmacy 1",
+    "5. ART / OI Pharmacy",
+    "6. Community Pharmacy 1",
+    "7. Community Pharmacy 2",
+    "8. Gyn-Obs / Pedy Pharmacy",
+    "9. Emergency Pharmacy 2"
+  ],
+  "storeUnits": [
+    "1. Medicines Store 1 (RDF)",
+    "2. Supply Store 2 (RDF)",
+    "3. Medicines Store 3 (Program)",
+    "4. Supply Store 4 (Program)",
+    "5. Community 1 Store",
+    "6. Community 2 Store"
+  ],
+  "dispensaries": {
+    "1. OPD Pharmacy": {
+      "Hamle": {
+        "begStock": 860145.64,
+        "received": 1374491.6,
+        "markup": 0.25,
+        "cash": 351641.0,
+        "credit": 0,
+        "free": 43558.8,
+        "cbhi": 1181059.95,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 18733.92,
+        "physicalSOH": 961628.936
+      },
+      "Nehase": {
+        "begStock": 961628.936,
+        "received": 758490.97,
+        "markup": 0.25,
+        "cash": 294467.0,
+        "credit": 0,
+        "free": 26331.65,
+        "cbhi": 995835.05,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 10426.4,
+        "physicalSOH": 671966.136
+      },
+      "Meskerem": {
+        "begStock": 671966.136,
+        "received": 1061765.65,
+        "markup": 0.25,
+        "cash": 527522.0,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 1098489.85,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 408216.848
+      },
+      "Tikimt": {
+        "begStock": 408216.848,
+        "received": 973429.02,
+        "markup": 0.25,
+        "cash": 453965.0,
+        "credit": 0,
+        "free": 19451.1,
+        "cbhi": 676535.05,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 3642.768,
+        "physicalSOH": 474047.88
+      },
+      "Hidar": {
+        "begStock": 474047.88,
+        "received": 1275597.66,
+        "markup": 0.25,
+        "cash": 562961.0,
+        "credit": 0,
+        "free": 34730.8,
+        "cbhi": 1142083.75,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 3942.4,
+        "physicalSOH": 364854.4
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "2. Chronic Care Pharmacy": {
+      "Hamle": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Nehase": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Meskerem": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tikimt": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "3. Inpatient Pharmacy": {
+      "Hamle": {
+        "begStock": 230457.064,
+        "received": 638116.06,
+        "markup": 0.25,
+        "cash": 306076.0,
+        "credit": 0,
+        "free": 3105.5,
+        "cbhi": 215959.55,
+        "maternity": 254186.7,
+        "oiProgram": 0,
+        "expired": 4589.8,
+        "physicalSOH": 241129.816
+      },
+      "Nehase": {
+        "begStock": 241129.816,
+        "received": 529595.6,
+        "markup": 0.25,
+        "cash": 291175.0,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 206921.65,
+        "maternity": 106577.5,
+        "oiProgram": 0,
+        "expired": 151.8,
+        "physicalSOH": 291011.32
+      },
+      "Meskerem": {
+        "begStock": 291011.32,
+        "received": 971504.82,
+        "markup": 0.25,
+        "cash": 646511.0,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 322710.65,
+        "maternity": 159746.2,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 384932.808
+      },
+      "Tikimt": {
+        "begStock": 384932.808,
+        "received": 864871.58,
+        "markup": 0.25,
+        "cash": 690057.0,
+        "credit": 0.0,
+        "free": 116472.05,
+        "cbhi": 384786.05,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 14485.56,
+        "physicalSOH": 326817.64
+      },
+      "Hidar": {
+        "begStock": 326817.64,
+        "received": 1009976.1,
+        "markup": 0.25,
+        "cash": 676420.0,
+        "credit": 0,
+        "free": 148715.15,
+        "cbhi": 401246.05,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 685.48,
+        "physicalSOH": 351960.07
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "4. Emergency Pharmacy 1": {
+      "Hamle": {
+        "begStock": 389545.56,
+        "received": 1147873.81,
+        "markup": 0.25,
+        "cash": 560292.5,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 264161.6,
+        "maternity": 545100.0,
+        "oiProgram": 0,
+        "expired": 832.96,
+        "physicalSOH": 481207.12
+      },
+      "Nehase": {
+        "begStock": 481207.12,
+        "received": 949714.958,
+        "markup": 0.25,
+        "cash": 500309.0,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 154611.25,
+        "maternity": 480737.25,
+        "oiProgram": 0,
+        "expired": 3280.52,
+        "physicalSOH": 529822.304
+      },
+      "Meskerem": {
+        "begStock": 529822.304,
+        "received": 682622.698,
+        "markup": 0.25,
+        "cash": 568051.0,
+        "credit": 0,
+        "free": 0.0,
+        "cbhi": 180082.75,
+        "maternity": 243212.45,
+        "oiProgram": 0,
+        "expired": 234.48,
+        "physicalSOH": 411423.624
+      },
+      "Tikimt": {
+        "begStock": 411423.624,
+        "received": 1069923.12,
+        "markup": 0.25,
+        "cash": 1071435.0,
+        "credit": 0,
+        "free": 15318.95,
+        "cbhi": 192546.95,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 1017.0,
+        "physicalSOH": 463485.352
+      },
+      "Hidar": {
+        "begStock": 463485.352,
+        "received": 808481.02,
+        "markup": 0.25,
+        "cash": 584750.0,
+        "credit": 0,
+        "free": 19160.55,
+        "cbhi": 196000.6,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 1284.832,
+        "physicalSOH": 569237.192
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "5. ART / OI Pharmacy": {
+      "Hamle": {
+        "begStock": 26820.024,
+        "received": 31918.17,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 14547.06,
+        "expired": 616.96,
+        "physicalSOH": 46462.376
+      },
+      "Nehase": {
+        "begStock": 46462.376,
+        "received": 5955.29,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 18509.92,
+        "expired": 0.0,
+        "physicalSOH": 37949.376
+      },
+      "Meskerem": {
+        "begStock": 37949.376,
+        "received": 14382.29,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 16640.5,
+        "expired": 0.0,
+        "physicalSOH": 39046.03
+      },
+      "Tikimt": {
+        "begStock": 39046.03,
+        "received": 35089.61,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 21691.87,
+        "expired": 1993.76,
+        "physicalSOH": 54771.176
+      },
+      "Hidar": {
+        "begStock": 54771.176,
+        "received": 24612.22,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 31501.95,
+        "expired": 0,
+        "physicalSOH": 53839.592
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "6. Community Pharmacy 1": {
+      "Hamle": {
+        "begStock": 385505.11,
+        "received": 247546.29,
+        "markup": 0.25,
+        "cash": 244700.0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 2352.0,
+        "physicalSOH": 435273.044
+      },
+      "Nehase": {
+        "begStock": 435273.044,
+        "received": 176479.99,
+        "markup": 0.25,
+        "cash": 255574.0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 407742.272
+      },
+      "Meskerem": {
+        "begStock": 407742.272,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 407742.272
+      },
+      "Tikimt": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 0.0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "7. Community Pharmacy 2": {
+      "Hamle": {
+        "begStock": 490967.66,
+        "received": 254412.77,
+        "markup": 0.25,
+        "cash": 400568.0,
+        "credit": 1073.8,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 972.84,
+        "physicalSOH": 442862.17
+      },
+      "Nehase": {
+        "begStock": 442862.168,
+        "received": 192748.11,
+        "markup": 0.25,
+        "cash": 358988.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 352957.152
+      },
+      "Meskerem": {
+        "begStock": 352957.152,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 352957.152
+      },
+      "Tikimt": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0.0,
+        "physicalSOH": 0.0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "8. Gyn-Obs / Pedy Pharmacy": {
+      "Hamle": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Nehase": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Meskerem": {
+        "begStock": 0.0,
+        "received": 386468.07,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 390197.85,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 82633.56
+      },
+      "Tikimt": {
+        "begStock": 82633.56,
+        "received": 827219.28,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 812099.65,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 263294.88
+      },
+      "Hidar": {
+        "begStock": 263294.88,
+        "received": 517033.35,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 832116.05,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 129902.04
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "9. Emergency Pharmacy 2": {
+      "Hamle": {
+        "begStock": 0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0.0,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Nehase": {
+        "begStock": 0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0.0,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Meskerem": {
+        "begStock": 0,
+        "received": 370817.76,
+        "markup": 0.25,
+        "cash": 202893.0,
+        "credit": 6183.0,
+        "free": 0,
+        "cbhi": 112325.8,
+        "maternity": 3667.6,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 122192.528
+      },
+      "Tikimt": {
+        "begStock": 0,
+        "received": 0.0,
+        "markup": 0.25,
+        "cash": 0.0,
+        "credit": 0.0,
+        "free": 0,
+        "cbhi": 0.0,
+        "maternity": 0.0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "markup": 0.25,
+        "cash": 0,
+        "credit": 0,
+        "free": 0,
+        "cbhi": 0,
+        "maternity": 0,
+        "oiProgram": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    }
+  },
+  "stores": {
+    "1. Medicines Store 1 (RDF)": {
+      "Hamle": {
+        "begStock": 6885392.44,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 6885392.44
+      },
+      "Nehase": {
+        "begStock": 6885392.44,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 6885392.44
+      },
+      "Meskerem": {
+        "begStock": 6885392.44,
+        "received": 5640156.92,
+        "issuedAPTS": 6339980.05,
+        "issuedLab": 1842359.04,
+        "issuedOther": 144335.1,
+        "expired": 42829.34,
+        "physicalSOH": 4157629.68
+      },
+      "Tikimt": {
+        "begStock": 4157629.68,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 4157629.68
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "2. Supply Store 2 (RDF)": {
+      "Hamle": {
+        "begStock": 1909203.76,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 1909203.76
+      },
+      "Nehase": {
+        "begStock": 1909203.76,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 1909203.76
+      },
+      "Meskerem": {
+        "begStock": 1909203.76,
+        "received": 2967781.86,
+        "issuedAPTS": 1510001.31,
+        "issuedLab": 1567738.95,
+        "issuedOther": 959924.54,
+        "expired": 425.94,
+        "physicalSOH": 848533.48
+      },
+      "Tikimt": {
+        "begStock": 848533.48,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 848533.48
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "3. Medicines Store 3 (Program)": {
+      "Hamle": {
+        "begStock": 9767951.07,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 9767951.07
+      },
+      "Nehase": {
+        "begStock": 9767951.07,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 9767951.07
+      },
+      "Meskerem": {
+        "begStock": 9767951.07,
+        "received": 6774681.82,
+        "issuedAPTS": 5256742.42,
+        "issuedLab": 56223.5,
+        "issuedOther": 2562299.69,
+        "expired": 143318.55,
+        "physicalSOH": 8525281.75
+      },
+      "Tikimt": {
+        "begStock": 8525281.75,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 8525281.75
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "4. Supply Store 4 (Program)": {
+      "Hamle": {
+        "begStock": 1831567.21,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 1831567.21
+      },
+      "Nehase": {
+        "begStock": 1831567.21,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 1831567.21
+      },
+      "Meskerem": {
+        "begStock": 1831567.21,
+        "received": 2687036.97,
+        "issuedAPTS": 144833.06,
+        "issuedLab": 1777528.3,
+        "issuedOther": 896900.72,
+        "expired": 68617.4,
+        "physicalSOH": 1638714.4
+      },
+      "Tikimt": {
+        "begStock": 1638714.4,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0.0,
+        "issuedOther": 0.0,
+        "expired": 0.0,
+        "physicalSOH": 1638714.4
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "5. Community 1 Store": {
+      "Hamle": {
+        "begStock": 1360076.98,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0.0,
+        "physicalSOH": 1360076.98
+      },
+      "Nehase": {
+        "begStock": 1360076.98,
+        "received": 480725.81,
+        "issuedAPTS": 424027.21,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 13078.45,
+        "physicalSOH": 1405102.35
+      },
+      "Meskerem": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0.0,
+        "physicalSOH": 0.0
+      },
+      "Tikimt": {
+        "begStock": 0.0,
+        "received": 0.0,
+        "issuedAPTS": 0.0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0.0,
+        "physicalSOH": 0.0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    },
+    "6. Community 2 Store": {
+      "Hamle": {
+        "begStock": 1209360.22,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 1209360.22
+      },
+      "Nehase": {
+        "begStock": 0.0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Meskerem": {
+        "begStock": 0.0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Tikimt": {
+        "begStock": 0.0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0.0
+      },
+      "Hidar": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tahisas": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Tir": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Yekatit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Megabit": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Miaziya": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Ginbot": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      },
+      "Sene": {
+        "begStock": 0,
+        "received": 0,
+        "issuedAPTS": 0,
+        "issuedLab": 0,
+        "issuedOther": 0,
+        "expired": 0,
+        "physicalSOH": 0
+      }
+    }
+  },
+  "service": [
+    {
+      "label": "Patients Served — Cash",
+      "isInput": true,
+      "months": {
+        "Hamle": 8443.0,
+        "Nehase": 4650.0,
+        "Meskerem": 9238.0,
+        "Tikimt": 6894.0,
+        "Hidar": 6583.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — Credit (Non-CBHI)",
+      "isInput": true,
+      "months": {
+        "Hamle": 3083.0,
+        "Nehase": 2821.0,
+        "Meskerem": 3441.0,
+        "Tikimt": 2429.0,
+        "Hidar": 2853.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — Free",
+      "isInput": true,
+      "months": {
+        "Hamle": 2182.0,
+        "Nehase": 1678.0,
+        "Meskerem": 3539.0,
+        "Tikimt": 2241.0,
+        "Hidar": 2306.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — Staff",
+      "isInput": true,
+      "months": {
+        "Hamle": 0.0,
+        "Nehase": 0.0,
+        "Meskerem": 0.0,
+        "Tikimt": 0,
+        "Hidar": 0.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — CBHI",
+      "isInput": true,
+      "months": {
+        "Hamle": 0.0,
+        "Nehase": 0.0,
+        "Meskerem": 0.0,
+        "Tikimt": 0,
+        "Hidar": 0.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Clients Served — Maternity (ANC+Del+PNC)",
+      "isInput": true,
+      "months": {
+        "Hamle": 1444.0,
+        "Nehase": 1267.0,
+        "Meskerem": 2646.0,
+        "Tikimt": 1705.0,
+        "Hidar": 1607.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — Program OI & ART",
+      "isInput": true,
+      "months": {
+        "Hamle": 132.0,
+        "Nehase": 0.0,
+        "Meskerem": 125.0,
+        "Tikimt": 125.0,
+        "Hidar": 511.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — Anti-Malaria & Anti-TB",
+      "isInput": true,
+      "months": {
+        "Hamle": 564.0,
+        "Nehase": 273.0,
+        "Meskerem": 801.0,
+        "Tikimt": 491.0,
+        "Hidar": 650.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Patients Served — SAM / MAM / Nutrition",
+      "isInput": true,
+      "months": {
+        "Hamle": 136.0,
+        "Nehase": 83.0,
+        "Meskerem": 67.0,
+        "Tikimt": 0,
+        "Hidar": 0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Total Patients Served per Month",
+      "isInput": false,
+      "months": {
+        "Hamle": 15984.0,
+        "Nehase": 10772.0,
+        "Meskerem": 19857.0,
+        "Tikimt": 13885.0,
+        "Hidar": 14510.0,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Active Dispensers Providing Service",
+      "isInput": true,
+      "months": {
+        "Hamle": 26.0,
+        "Nehase": 28.0,
+        "Meskerem": 27.0,
+        "Tikimt": 28.0,
+        "Hidar": 28.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Working Days in Month",
+      "isInput": true,
+      "months": {
+        "Hamle": 30.0,
+        "Nehase": 30.0,
+        "Meskerem": 30.0,
+        "Tikimt": 30.0,
+        "Hidar": 30.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Average Patients Served per Day",
+      "isInput": false,
+      "months": {
+        "Hamle": 532.8,
+        "Nehase": 359.0667,
+        "Meskerem": 661.9,
+        "Tikimt": 462.8333,
+        "Hidar": 483.6667,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Average Patients per Dispenser / Month",
+      "isInput": false,
+      "months": {
+        "Hamle": 614.7692,
+        "Nehase": 384.7143,
+        "Meskerem": 735.4444,
+        "Tikimt": 495.8929,
+        "Hidar": 518.2143,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Drug Use Counseling Sessions Held",
+      "isInput": true,
+      "months": {
+        "Hamle": 30125.0,
+        "Nehase": 19297.0,
+        "Meskerem": 35748.0,
+        "Tikimt": 24096.0,
+        "Hidar": 2581.0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "Avg Counseling per Dispenser / Month",
+      "isInput": false,
+      "months": {
+        "Hamle": 1158.6538,
+        "Nehase": 689.1786,
+        "Meskerem": 1324.0,
+        "Tikimt": 860.5714,
+        "Hidar": 92.1786,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Avg Medicines Dispensed per Encounter",
+      "isInput": false,
+      "months": {
+        "Hamle": 1.8847,
+        "Nehase": 1.7914,
+        "Meskerem": 1.8003,
+        "Tikimt": 1.7354,
+        "Hidar": 0.1779,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Avg Cash Medicine Price per Patient (Birr)",
+      "isInput": false,
+      "months": {
+        "Hamle": 220.689,
+        "Nehase": 365.7017,
+        "Meskerem": 210.5409,
+        "Tikimt": 321.3602,
+        "Hidar": 277.0972,
+        "Tahisas": 0.0,
+        "Tir": 0.0,
+        "Yekatit": 0.0,
+        "Megabit": 0.0,
+        "Miaziya": 0.0,
+        "Ginbot": 0.0,
+        "Sene": 0.0
+      }
+    },
+    {
+      "label": "Key Indicator Medicines Availability (%)",
+      "isInput": true,
+      "months": {
+        "Hamle": 0.3271,
+        "Nehase": 0.1785,
+        "Meskerem": 0.5283,
+        "Tikimt": 0.2,
+        "Hidar": 0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    },
+    {
+      "label": "EHSTG Affordability Rating",
+      "isInput": false,
+      "months": {
+        "Hamle": 0,
+        "Nehase": 0,
+        "Meskerem": 0,
+        "Tikimt": 0,
+        "Hidar": 0,
+        "Tahisas": 0,
+        "Tir": 0,
+        "Yekatit": 0,
+        "Megabit": 0,
+        "Miaziya": 0,
+        "Ginbot": 0,
+        "Sene": 0
+      }
+    }
+  ],
+  "staffRotations": [
+    {
+      "id": "R1",
+      "name": "Rotation 1 — First 6-Month Shift (2019 E.C.)",
+      "amName": "የመጀመሪያው 6 ወር ፈረቃ",
+      "startMonth": "Hamle",
+      "endMonth": "Tahisas",
+      "months": [
+        "Hamle",
+        "Nehase",
+        "Meskerem",
+        "Tikimt",
+        "Hidar",
+        "Tahisas"
+      ],
+      "rows": [
+        {
+          "num": 1,
+          "unit": "1. OPD Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "Wondemagegn Alemayehu",
+          "head": "Wondemagegn Alemayehu",
+          "pharmacists": [
+            "Meseret Petros",
+            "Bethlehem Yishak",
+            "Mulu Mohammed",
+            "Genet Nardos",
+            "Tenaye Dansamo",
+            "Tsion Girma",
+            "Asnakech G/Mariam",
+            "Mirtinesh Arega",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 2,
+          "unit": "2. Chronic Care Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 3,
+          "unit": "3. Inpatient Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "Clinical Pharmacist Hizkiel Demissie",
+          "head": "Clinical Pharmacist Mesfin Kenbata",
+          "pharmacists": [
+            "Pharmacist Tarikayhu Bonga",
+            "Pharmacist Felekech Elias",
+            "Pharmacist Meseret Taye",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 4,
+          "unit": "4. Emergency Pharmacy 1",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "Kinfe Yakob",
+          "pharmacists": [
+            "Melke Dartumo",
+            "Andualem Kassa",
+            "Aster Daniel",
+            "Daniel Assegid",
+            "Luelayhu Belayneh",
+            "Tirufat Gegamo",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 5,
+          "unit": "5. ART / OI Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "Habtamu Yosef",
+          "pharmacists": [
+            "Habtamu Yosef",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 6,
+          "unit": "6. Community Pharmacy 1",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 7,
+          "unit": "7. Community Pharmacy 2",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 8,
+          "unit": "8. Gyn-Obs / Pedy Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "Mihiret Zerihun",
+          "pharmacists": [
+            "Sisaye Abebayhu",
+            "Feven Wolde",
+            "Haymanot Hile",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 9,
+          "unit": "9. Emergency Pharmacy 2",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "Kinfe Yakob",
+          "pharmacists": [
+            "Melke Dartumo",
+            "Andualem Kassa",
+            "Aster Daniel",
+            "Daniel Assegid",
+            "Luelayhu Belayneh",
+            "Tirufat Gegamo",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 10,
+          "unit": "1. Medicines Store 1 (RDF)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 11,
+          "unit": "2. Supply Store 2 (RDF)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 12,
+          "unit": "3. Medicines Store 3 (Program)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 13,
+          "unit": "4. Supply Store 4 (Program)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 14,
+          "unit": "5. Community 1 Store",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 15,
+          "unit": "6. Community 2 Store",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "Rotation 2 — Second 6-Month Shift (2019 E.C.)",
+      "amName": "ሁለተኛው 6 ወር ፈረቃ",
+      "startMonth": "Tir",
+      "endMonth": "Sene",
+      "months": [
+        "Tir",
+        "Yekatit",
+        "Megabit",
+        "Miaziya",
+        "Ginbot",
+        "Sene"
+      ],
+      "rows": [
+        {
+          "num": 1,
+          "unit": "1. OPD Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 2,
+          "unit": "2. Chronic Care Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 3,
+          "unit": "3. Inpatient Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 4,
+          "unit": "4. Emergency Pharmacy 1",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 5,
+          "unit": "5. ART / OI Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 6,
+          "unit": "6. Community Pharmacy 1",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 7,
+          "unit": "7. Community Pharmacy 2",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 8,
+          "unit": "8. Gyn-Obs / Pedy Pharmacy",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 9,
+          "unit": "9. Emergency Pharmacy 2",
+          "category": "Dispensary",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 10,
+          "unit": "1. Medicines Store 1 (RDF)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 11,
+          "unit": "2. Supply Store 2 (RDF)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 12,
+          "unit": "3. Medicines Store 3 (Program)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 13,
+          "unit": "4. Supply Store 4 (Program)",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 14,
+          "unit": "5. Community 1 Store",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "num": 15,
+          "unit": "6. Community 2 Store",
+          "category": "Store",
+          "coordinator": "",
+          "head": "",
+          "pharmacists": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}
