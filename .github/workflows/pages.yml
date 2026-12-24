@@ -28,6 +28,8 @@ jobs:
           cache-dependency-path: client/package-lock.json
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Install frontend dependencies
         run: npm ci --prefix client
       - name: Build frontend for GitHub Pages
